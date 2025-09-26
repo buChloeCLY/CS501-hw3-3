@@ -16,7 +16,7 @@ This Android application demonstrates a contact list, and:
 5. Tap the FAB to smoothly scroll back to the top
 
 **Technical Implementation**
-- LazyColumn** with stickyHeaders() for efficient list rendering
+- LazyColumn with stickyHeaders() for efficient list rendering
 - LazyListState to track scroll position and control scrolling
 - ExperimentalFoundationApi and stickyHeader for Sticky Headers
 - Coroutine scope for smooth scroll animations
